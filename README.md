@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة langchain_google_alloydb_pg للغة APL
 
 مكتبة langchain_google_alloydb_pg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain_google_alloydb_pg`.
